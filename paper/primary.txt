@@ -1,0 +1,1 @@
+Primary exact empirical bootstrap pp [ 1.4084507  -4.22535211  7.04225352]

@@ -1,0 +1,15 @@
+# Public feedback audit | Reproduction notes
+
+Run `python summarize.py` with Python 3.12 and NumPy in this directory to regenerate audit_results.csv, by_task.csv and by_condition.csv from turns.csv, alternative.csv, retry.csv and episodes.csv. This summary step never executes model code. Compare the printed statistics with summary.txt. Verify the archived inputs with `sha256sum -c inputs.sha256`.
+
+## Reading the data
+
+Keys are effort, protocol, task, zero-based repeat and one-based code turn (1, 3, 5). In turns.csv the source digest is SHA-256 over the stripped extracted text encoded as UTF-8. The logged, reference and audited columns count successful examples. Reference uses exact whitespace-separated tokens. Audited uses the task-aware checks in audit.py and validators.py. Outcomes encode audited per-case pass flags in dataset order. A syntax error or runtime exception counts as failure. No fresh test means no public record was logged. The archive omits the actual programs and test material.
+
+The classification in audit_results.csv gives priority to extraction differences. Alternative_passed applies only where selecting the last explicitly Python-labelled block changes the extracted source. The alternative did not run in the original experiment. Early events are turns 1 and 3. Episodes_early counts each episode once if a corrected checker or alternative extraction changes at least one early suite from failure to full pass. The term “all extraction” in summary.txt identifies a stricter task exclusion that also removes any alternative-only discrepancy at any turn. The summary uses the original reported output tokens with equal task weighting, paired resampling of whole tasks, 10,000 draws and Python random seed 0. Ratios divide aggregate means in each draw. Intervals are exploratory.
+
+## Optional source replay
+
+Only run model-generated programs in a disposable Linux environment without credentials or network, with libseccomp.so.2, system resource limits and external containment. The private pairbench-phase3.zip (SHA-256 0b6757b39d007c5c20a74763e272be4118d89d65b679fcd9dd79c2d447146958) is required beside load.py. Use a fresh directory. Run audit.py, alternative.py, retry.py, then summarize.py, copying episodes.csv from this archive. Start without retry.csv when regenerating to avoid reusing old results.
+
+The first replay used a separate restricted process per turn with fresh globals and streams per public case, 768 MiB address space, 32 CPU seconds and 35 wall seconds per suite. Case retries used individual processes, up to 32 CPU seconds and 130 wall seconds. Two low solo cases at the suite level (abc390_g r0 turn 1 and abc397_g r0 turn 3) used 10 CPU seconds and 100 wall seconds per example for their saved retry rows. retry.py uses the longer retry budget for all rows on a fresh replay. Timing and process outcomes can vary. A limit is recorded as unknown, never as a proven wrong answer. No attempt is made to reproduce original host timing. Original public logs report counts only, so agreement does not establish case identities for partially solved suites.

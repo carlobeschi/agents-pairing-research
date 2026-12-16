@@ -1,0 +1,338 @@
+metric,comparison,estimate,lower,upper
+frozen,low solo,0.684211,0.559211,0.802632
+frozen,low pair,0.690789,0.565789,0.809211
+frozen,low adversarial,0.697368,0.572368,0.815789
+frozen,medium solo,0.756579,0.638158,0.868421
+frozen,medium pair,0.789474,0.677632,0.888158
+frozen,medium adversarial,0.756579,0.644737,0.855263
+frozen,low pair - solo,0.006579,-0.092105,0.098684
+frozen,low pair - adversarial,-0.006579,-0.078947,0.059211
+frozen,low adversarial - solo,0.013158,-0.065789,0.085526
+frozen,medium pair - solo,0.032895,-0.026316,0.098684
+frozen,medium pair - adversarial,0.032895,-0.0,0.072368
+frozen,medium adversarial - solo,0.0,-0.059211,0.065789
+frozen,effort solo,0.072368,0.006579,0.138158
+frozen,effort pair,0.098684,0.032895,0.171053
+frozen,effort adversarial,0.059211,-0.0,0.125
+frozen,mean effort,0.076754,0.037281,0.120614
+frozen,interaction pair vs solo,0.026316,-0.065789,0.125
+frozen,interaction pair vs adversarial,0.039474,-0.026316,0.111842
+frozen,interaction adversarial vs solo,-0.013158,-0.098684,0.092105
+strict,low solo,0.723684,0.605263,0.835526
+strict,low pair,0.717105,0.592105,0.828947
+strict,low adversarial,0.736842,0.618421,0.842105
+strict,medium solo,0.815789,0.717105,0.907895
+strict,medium pair,0.809211,0.703947,0.901316
+strict,medium adversarial,0.802632,0.703947,0.888158
+strict,low pair - solo,-0.006579,-0.098684,0.085526
+strict,low pair - adversarial,-0.019737,-0.085526,0.046053
+strict,low adversarial - solo,0.013158,-0.065789,0.085526
+strict,medium pair - solo,-0.006579,-0.072368,0.059211
+strict,medium pair - adversarial,0.006579,-0.046053,0.052632
+strict,medium adversarial - solo,-0.013158,-0.072368,0.052632
+strict,effort solo,0.092105,0.019737,0.164474
+strict,effort pair,0.092105,0.026316,0.164474
+strict,effort adversarial,0.065789,0.0,0.131579
+strict,mean effort,0.083333,0.041667,0.129386
+strict,interaction pair vs solo,0.0,-0.098684,0.098684
+strict,interaction pair vs adversarial,0.026316,-0.046053,0.098684
+strict,interaction adversarial vs solo,-0.026316,-0.111842,0.078947
+input,low solo,47279.144737,46487.197368,48136.032895
+input,low pair,47806.914474,47093.802632,48572.598684
+input,low adversarial,48180.743421,47454.947368,48941.513158
+input,medium solo,47947.921053,47043.309211,48928.052632
+input,medium pair,48171.907895,47322.875,49080.736842
+input,medium adversarial,48802.059211,47918.967105,49753.796053
+input,low pair - solo,527.769737,319.901316,727.467105
+input,low pair - adversarial,-373.828947,-558.309211,-195.434211
+input,low adversarial - solo,901.598684,660.625,1116.986842
+input,medium pair - solo,223.986842,-57.302632,565.5
+input,medium pair - adversarial,-630.151316,-819.361842,-463.223684
+input,medium adversarial - solo,854.138158,579.717105,1175.690789
+input,effort solo,668.776316,360.848684,1025.539474
+input,effort pair,364.993421,71.855263,707.309211
+input,effort adversarial,621.315789,303.848684,993.914474
+input,mean effort,551.695175,311.778509,835.620614
+input,interaction pair vs solo,-303.782895,-655.111842,132.407895
+input,interaction pair vs adversarial,-256.322368,-483.282895,-27.848684
+input,interaction adversarial vs solo,-47.460526,-396.111842,391.960526
+output,low solo,5656.026316,4841.625,6459.388158
+output,low pair,4895.072368,4167.085526,5621.881579
+output,low adversarial,5691.888158,4881.578947,6497.960526
+output,medium solo,9313.967105,7544.144737,11164.144737
+output,medium pair,7936.348684,6244.578947,9790.894737
+output,medium adversarial,10204.789474,8225.743421,12257.203947
+output,low pair - solo,-760.953947,-1018.973684,-515.085526
+output ratio,low pair / solo,0.865461,0.827897,0.905224
+output,low pair - adversarial,-796.815789,-1044.776316,-550.085526
+output ratio,low pair / adversarial,0.860009,0.823221,0.900357
+output,low adversarial - solo,35.861842,-179.184211,266.322368
+output ratio,low adversarial / solo,1.00634,0.969164,1.047951
+output,medium pair - solo,-1377.618421,-1932.894737,-816.592105
+output ratio,medium pair / solo,0.852091,0.794871,0.913527
+output,medium pair - adversarial,-2268.440789,-2990.157895,-1551.467105
+output ratio,medium pair / adversarial,0.777708,0.720662,0.842675
+output,medium adversarial - solo,890.822368,253.335526,1543.217105
+output ratio,medium adversarial / solo,1.095644,1.02731,1.164824
+output,effort solo,3657.940789,2584.861842,4845.171053
+output ratio,effort solo,1.646733,1.501829,1.796164
+output,effort pair,3041.276316,1976.184211,4275.822368
+output ratio,effort pair,1.621293,1.444293,1.802164
+output,effort adversarial,4512.901316,3218.467105,5912.190789
+output ratio,effort adversarial,1.792865,1.625323,1.964103
+output,mean effort,3737.372807,2642.686404,4947.528509
+output,interaction pair vs solo,-616.664474,-1232.111842,34.921053
+output,interaction pair vs adversarial,-1471.625,-2212.611842,-729.644737
+output,interaction adversarial vs solo,854.960526,207.934211,1506.434211
+seconds,low solo,120.939737,106.236776,135.495461
+seconds,low pair,104.759474,91.568487,117.805
+seconds,low adversarial,118.987895,104.490592,133.401645
+seconds,medium solo,186.000197,154.187566,219.173092
+seconds,medium pair,159.337961,128.842368,192.722961
+seconds,medium adversarial,199.810724,164.319342,236.683684
+seconds,low pair - solo,-16.180263,-20.89375,-11.654671
+seconds,low pair - adversarial,-14.228421,-18.883289,-9.583421
+seconds,low adversarial - solo,-1.951842,-5.775526,2.110132
+seconds,medium pair - solo,-26.662237,-36.673947,-16.541053
+seconds,medium pair - adversarial,-40.472763,-53.465724,-27.5125
+seconds,medium adversarial - solo,13.810526,2.370263,25.625395
+seconds,effort solo,65.060461,45.806513,86.330789
+seconds,effort pair,54.578487,35.400197,76.857895
+seconds,effort adversarial,80.822829,57.521447,106.058355
+seconds,mean effort,66.820592,47.200833,88.565088
+seconds,interaction pair vs solo,-10.481974,-21.685197,1.448092
+seconds,interaction pair vs adversarial,-26.244342,-39.705461,-12.785197
+seconds,interaction adversarial vs solo,15.762368,3.907368,27.717763
+public,low solo,0.828947,0.736842,0.907895
+public,low pair,0.901316,0.835526,0.953947
+public,low adversarial,0.868421,0.789474,0.934211
+public,medium solo,0.934211,0.868421,0.986842
+public,medium pair,0.934211,0.901316,0.967105
+public,medium adversarial,0.907895,0.861842,0.953947
+public,low pair - solo,0.072368,-0.013158,0.164474
+public,low pair - adversarial,0.032895,-0.032895,0.105263
+public,low adversarial - solo,0.039474,-0.032895,0.105263
+public,medium pair - solo,0.0,-0.052632,0.065789
+public,medium pair - adversarial,0.026316,-0.013158,0.072368
+public,medium adversarial - solo,-0.026316,-0.085526,0.039474
+public,effort solo,0.105263,0.026316,0.190789
+public,effort pair,0.032895,-0.019737,0.092105
+public,effort adversarial,0.039474,-0.019737,0.105263
+public,mean effort,0.059211,0.019737,0.100877
+public,interaction pair vs solo,-0.072368,-0.177632,0.032895
+public,interaction pair vs adversarial,-0.006579,-0.078947,0.072368
+public,interaction adversarial vs solo,-0.065789,-0.157895,0.046053
+t1,low solo,1755.223684,1483.618421,2020.151316
+t1,low pair,1558.611842,1302.118421,1810.348684
+t1,low adversarial,1692.526316,1426.177632,1953.394737
+t1,medium solo,3098.828947,2474.934211,3747.796053
+t1,medium pair,2894.144737,2263.440789,3544.710526
+t1,medium adversarial,3127.065789,2503.822368,3761.381579
+t1,low pair - solo,-196.611842,-266.052632,-129.578947
+t1 ratio,low pair / solo,0.887985,0.852071,0.925649
+t1,low pair - adversarial,-133.914474,-224.796053,-53.493421
+t1 ratio,low pair / adversarial,0.920879,0.8701,0.967659
+t1,low adversarial - solo,-62.697368,-131.348684,4.940789
+t1 ratio,low adversarial / solo,0.96428,0.926307,1.002992
+t1,medium pair - solo,-204.684211,-357.953947,-40.348684
+t1 ratio,medium pair / solo,0.933948,0.882149,0.986812
+t1,medium pair - adversarial,-232.921053,-409.638158,-54.210526
+t1 ratio,medium pair / adversarial,0.925515,0.86638,0.98233
+t1,medium adversarial - solo,28.236842,-147.315789,204.190789
+t1 ratio,medium adversarial / solo,1.009112,0.954015,1.068094
+t1,effort solo,1343.605263,970.710526,1747.131579
+t1 ratio,effort solo,1.765489,1.623182,1.904566
+t1,effort pair,1335.532895,937.993421,1771.164474
+t1 ratio,effort pair,1.856873,1.678982,2.025989
+t1,effort adversarial,1434.539474,1049.868421,1845.592105
+t1 ratio,effort adversarial,1.847573,1.691664,2.001394
+t1,mean effort,1371.225877,994.506579,1768.861842
+t1,interaction pair vs solo,-8.072368,-163.638158,183.197368
+t1,interaction pair vs adversarial,-99.006579,-307.315789,122.375
+t1,interaction adversarial vs solo,90.934211,-79.006579,259.460526
+t2,low solo,858.763158,759.269737,960.565789
+t2,low pair,826.796053,717.440789,937.993421
+t2,low adversarial,911.657895,794.361842,1030.210526
+t2,medium solo,1513.25,1245.723684,1805.342105
+t2,medium pair,1242.157895,992.868421,1516.552632
+t2,medium adversarial,1682.276316,1376.342105,2004.848684
+t2,low pair - solo,-31.967105,-92.736842,28.914474
+t2,low pair - adversarial,-84.861842,-166.598684,0.125
+t2,low adversarial - solo,52.894737,-13.769737,118.888158
+t2,medium pair - solo,-271.092105,-458.75,-84.157895
+t2,medium pair - adversarial,-440.118421,-616.532895,-275.940789
+t2,medium adversarial - solo,169.026316,21.447368,311.072368
+t2,effort solo,654.486842,441.427632,899.671053
+t2,effort pair,415.361842,231.434211,632.763158
+t2,effort adversarial,770.618421,543.065789,1023.335526
+t2,mean effort,613.489035,426.70614,818.79386
+t2,interaction pair vs solo,-239.125,-454.953947,-39.993421
+t2,interaction pair vs adversarial,-355.256579,-564.125,-166.868421
+t2,interaction adversarial vs solo,116.131579,-57.151316,275.769737
+t3,low solo,1250.157895,1025.769737,1480.539474
+t3,low pair,967.230263,796.282895,1150.697368
+t3,low adversarial,1185.677632,991.776316,1387.993421
+t3,medium solo,1799.506579,1424.552632,2198.407895
+t3,medium pair,1477.868421,1071.335526,1952.453947
+t3,medium adversarial,2080.539474,1571.289474,2650.901316
+t3,low pair - solo,-282.927632,-402.453947,-170.835526
+t3,low pair - adversarial,-218.447368,-327.894737,-106.019737
+t3,low adversarial - solo,-64.480263,-171.059211,34.703947
+t3,medium pair - solo,-321.638158,-554.907895,-83.815789
+t3,medium pair - adversarial,-602.671053,-943.263158,-316.243421
+t3,medium adversarial - solo,281.032895,2.427632,585.138158
+t3,effort solo,549.348684,328.460526,781.447368
+t3,effort pair,510.638158,201.019737,880.809211
+t3,effort adversarial,894.861842,506.203947,1376.960526
+t3,mean effort,651.616228,388.118421,954.274123
+t3,interaction pair vs solo,-38.710526,-319.559211,260.539474
+t3,interaction pair vs adversarial,-384.223684,-812.480263,-22.657895
+t3,interaction adversarial vs solo,345.513158,32.901316,701.493421
+t4,low solo,756.118421,657.519737,862.427632
+t4,low pair,672.065789,569.322368,777.039474
+t4,low adversarial,823.046053,703.217105,949.875
+t4,medium solo,1296.256579,1053.375,1558.197368
+t4,medium pair,1062.401316,851.986842,1293.184211
+t4,medium adversarial,1514.342105,1207.888158,1838.559211
+t4,low pair - solo,-84.052632,-147.131579,-16.467105
+t4,low pair - adversarial,-150.980263,-230.743421,-73.802632
+t4,low adversarial - solo,66.927632,-12.671053,155.822368
+t4,medium pair - solo,-233.855263,-401.348684,-78.473684
+t4,medium pair - adversarial,-451.940789,-674.335526,-252.263158
+t4,medium adversarial - solo,218.085526,22.546053,422.592105
+t4,effort solo,540.138158,358.848684,739.828947
+t4,effort pair,390.335526,236.467105,564.690789
+t4,effort adversarial,691.296053,479.730263,922.296053
+t4,mean effort,540.589912,385.083333,709.223684
+t4,interaction pair vs solo,-149.802632,-335.085526,19.493421
+t4,interaction pair vs adversarial,-300.960526,-522.651316,-96.986842
+t4,interaction adversarial vs solo,151.157895,-22.026316,338.914474
+t5,low solo,1035.763158,848.157895,1237.940789
+t5,low pair,870.368421,730.736842,1009.763158
+t5,low adversarial,1078.980263,913.743421,1253.736842
+t5,medium solo,1606.125,1245.078947,1991.019737
+t5,medium pair,1259.776316,962.046053,1610.953947
+t5,medium adversarial,1800.565789,1421.151316,2207.052632
+t5,low pair - solo,-165.394737,-270.973684,-65.506579
+t5,low pair - adversarial,-208.611842,-300.842105,-121.098684
+t5,low adversarial - solo,43.217105,-35.973684,121.210526
+t5,medium pair - solo,-346.348684,-567.697368,-141.467105
+t5,medium pair - adversarial,-540.789474,-820.842105,-273.980263
+t5,medium adversarial - solo,194.440789,-60.111842,434.177632
+t5,effort solo,570.361842,328.776316,860.046053
+t5,effort pair,389.407895,191.631579,624.111842
+t5,effort adversarial,721.585526,471.006579,1008.552632
+t5,mean effort,560.451754,366.778509,769.245614
+t5,interaction pair vs solo,-180.953947,-443.197368,76.335526
+t5,interaction pair vs adversarial,-332.177632,-614.986842,-64.822368
+t5,interaction adversarial vs solo,151.223684,-132.407895,410.309211
+post_first,low solo,3900.802632,3346.526316,4460.861842
+post_first,low pair,3336.460526,2852.118421,3829.578947
+post_first,low adversarial,3999.361842,3444.401316,4564.907895
+post_first,medium solo,6215.138158,5015.361842,7472.690789
+post_first,medium pair,5042.203947,3929.065789,6301.309211
+post_first,medium adversarial,7077.723684,5694.368421,8523.960526
+post_first,low pair - solo,-564.342105,-808.414474,-338.993421
+post_first ratio,low pair / solo,0.855327,0.804005,0.910181
+post_first,low pair - adversarial,-662.901316,-889.611842,-444.190789
+post_first ratio,low pair / adversarial,0.834248,0.787903,0.884052
+post_first,low adversarial - solo,98.559211,-86.302632,295.151316
+post_first ratio,low adversarial / solo,1.025266,0.978326,1.07789
+post_first,medium pair - solo,-1172.934211,-1760.019737,-605.559211
+post_first ratio,medium pair / solo,0.811278,0.72923,0.903238
+post_first,medium pair - adversarial,-2035.519737,-2694.789474,-1381.506579
+post_first ratio,medium pair / adversarial,0.712405,0.643376,0.79392
+post_first,medium adversarial - solo,862.585526,304.532895,1435.743421
+post_first ratio,medium adversarial / solo,1.138788,1.049268,1.231932
+post_first,effort solo,2314.335526,1542.157895,3155.111842
+post_first ratio,effort solo,1.593297,1.425164,1.771861
+post_first,effort pair,1705.743421,950.947368,2592.605263
+post_first ratio,effort pair,1.511243,1.303431,1.730388
+post_first,effort adversarial,3078.361842,2131.401316,4118.177632
+post_first ratio,effort adversarial,1.769713,1.582353,1.96792
+post_first,mean effort,2366.14693,1608.392544,3201.087719
+post_first,interaction pair vs solo,-608.592105,-1310.657895,85.881579
+post_first,interaction pair vs adversarial,-1372.618421,-2066.532895,-671.072368
+post_first,interaction adversarial vs solo,764.026316,171.065789,1355.460526
+public_only,low solo,0.105263,0.032895,0.197368
+public_only,low pair,0.184211,0.092105,0.289474
+public_only,low adversarial,0.131579,0.052632,0.223684
+public_only,medium solo,0.118421,0.046053,0.210526
+public_only,medium pair,0.125,0.046053,0.217105
+public_only,medium adversarial,0.105263,0.032895,0.197368
+public_only,low pair - solo,0.078947,0.006579,0.157895
+public_only,low pair - adversarial,0.052632,0.006579,0.105263
+public_only,low adversarial - solo,0.026316,-0.013158,0.065789
+public_only,medium pair - solo,0.006579,-0.052632,0.072368
+public_only,medium pair - adversarial,0.019737,-0.019737,0.065789
+public_only,medium adversarial - solo,-0.013158,-0.046053,0.019737
+public_only,effort solo,0.013158,-0.026316,0.065789
+public_only,effort pair,-0.059211,-0.118421,-0.019737
+public_only,effort adversarial,-0.026316,-0.085526,0.032895
+public_only,mean effort,-0.024123,-0.063596,0.015351
+public_only,interaction pair vs solo,-0.072368,-0.151316,-0.006579
+public_only,interaction pair vs adversarial,-0.032895,-0.085526,0.013158
+public_only,interaction adversarial vs solo,-0.039474,-0.098684,0.013158
+all_timeouts_pass,low solo,0.730263,0.611842,0.842105
+all_timeouts_pass,low pair,0.756579,0.638158,0.868421
+all_timeouts_pass,low adversarial,0.769737,0.657895,0.868421
+all_timeouts_pass,medium solo,0.822368,0.723684,0.914474
+all_timeouts_pass,medium pair,0.815789,0.710526,0.907895
+all_timeouts_pass,medium adversarial,0.802632,0.703947,0.888158
+all_timeouts_pass,low pair - solo,0.026316,-0.072368,0.125
+all_timeouts_pass,low pair - adversarial,-0.013158,-0.092105,0.059211
+all_timeouts_pass,low adversarial - solo,0.039474,-0.032895,0.105263
+all_timeouts_pass,medium pair - solo,-0.006579,-0.078947,0.065789
+all_timeouts_pass,medium pair - adversarial,0.013158,-0.039474,0.065789
+all_timeouts_pass,medium adversarial - solo,-0.019737,-0.085526,0.046053
+all_timeouts_pass,effort solo,0.092105,0.019737,0.164474
+all_timeouts_pass,effort pair,0.059211,-0.006579,0.125
+all_timeouts_pass,effort adversarial,0.032895,-0.032895,0.098684
+all_timeouts_pass,mean effort,0.061404,0.019737,0.105263
+all_timeouts_pass,interaction pair vs solo,-0.032895,-0.131579,0.065789
+all_timeouts_pass,interaction pair vs adversarial,0.026316,-0.052632,0.111842
+all_timeouts_pass,interaction adversarial vs solo,-0.059211,-0.151316,0.052632
+omit3,low solo,0.728571,0.607143,0.842857
+omit3,low pair,0.721429,0.6,0.835714
+omit3,low adversarial,0.735714,0.607143,0.85
+omit3,medium solo,0.807143,0.7,0.9
+omit3,medium pair,0.821429,0.714286,0.914286
+omit3,medium adversarial,0.8,0.692857,0.892857
+omit3,low pair - solo,-0.007143,-0.107143,0.092857
+omit3,low pair - adversarial,-0.014286,-0.092857,0.05
+omit3,low adversarial - solo,0.007143,-0.071429,0.085714
+omit3,medium pair - solo,0.014286,-0.042857,0.071429
+omit3,medium pair - adversarial,0.021429,-0.028571,0.064286
+omit3,medium adversarial - solo,-0.007143,-0.071429,0.064286
+omit3,effort solo,0.078571,0.007143,0.15
+omit3,effort pair,0.1,0.028571,0.171429
+omit3,effort adversarial,0.064286,-0.007143,0.135714
+omit3,mean effort,0.080952,0.038095,0.128571
+omit3,interaction pair vs solo,0.021429,-0.071429,0.121429
+omit3,interaction pair vs adversarial,0.035714,-0.042857,0.114286
+omit3,interaction adversarial vs solo,-0.014286,-0.107143,0.1
+omit4,low solo,0.727941,0.602941,0.845588
+omit4,low pair,0.742647,0.617647,0.852941
+omit4,low adversarial,0.757353,0.639706,0.867647
+omit4,medium solo,0.830882,0.727941,0.919118
+omit4,medium pair,0.838235,0.735294,0.926471
+omit4,medium adversarial,0.801471,0.691176,0.897059
+omit4,low pair - solo,0.014706,-0.080882,0.110294
+omit4,low pair - adversarial,-0.014706,-0.088235,0.051471
+omit4,low adversarial - solo,0.029412,-0.036765,0.102941
+omit4,medium pair - solo,0.007353,-0.051471,0.066176
+omit4,medium pair - adversarial,0.036765,0.0,0.073529
+omit4,medium adversarial - solo,-0.029412,-0.080882,0.022059
+omit4,effort solo,0.102941,0.051471,0.161765
+omit4,effort pair,0.095588,0.022059,0.169118
+omit4,effort adversarial,0.044118,-0.014706,0.102941
+omit4,mean effort,0.080882,0.036765,0.129902
+omit4,interaction pair vs solo,-0.007353,-0.095588,0.073529
+omit4,interaction pair vs adversarial,0.051471,-0.014706,0.125
+omit4,interaction adversarial vs solo,-0.058824,-0.125,0.0
+solves per 10k output,low solo,1.279492,0.968802,1.662421
+solves per 10k output,low pair,1.464953,1.096302,1.918915
+solves per 10k output,low adversarial,1.294548,0.994824,1.65648
+solves per 10k output,medium solo,0.875878,0.658061,1.168413
+solves per 10k output,medium pair,1.019626,0.738294,1.403988
+solves per 10k output,medium adversarial,0.786524,0.593364,1.048454

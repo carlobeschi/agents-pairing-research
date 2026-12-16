@@ -1,0 +1,17 @@
+{
+  "n": 20,
+  "solved": 18,
+  "pass_rate": 0.9,
+  "mean_calls": 5.0,
+  "mean_input_tokens": 19535.1,
+  "mean_output_tokens": 32067.85,
+  "mean_cost_usd": 0.01845846775,
+  "pass_rate_by_difficulty": {
+    "hard": 0.9
+  },
+  "protocol": "solo",
+  "model": "claude:haiku",
+  "effort": null,
+  "split": "dev",
+  "errors": 0
+}

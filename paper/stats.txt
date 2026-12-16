@@ -1,0 +1,50 @@
+changed Counter({('abc396_e', '1'): 24, ('arc191_c', '1'): 6, ('arc195_c', '1'): 6, ('arc194_c', '0'): 1})
+strict low solo 0.723684 0.605263 0.835526
+strict low pair 0.717105 0.592105 0.828947
+strict low adversarial 0.736842 0.618421 0.842105
+strict medium solo 0.815789 0.717105 0.907895
+strict medium pair 0.809211 0.703947 0.901316
+strict medium adversarial 0.802632 0.703947 0.888158
+strict low pair - solo -0.006579 -0.098684 0.085526
+strict low pair - adversarial -0.019737 -0.085526 0.046053
+strict low adversarial - solo 0.013158 -0.065789 0.085526
+strict medium pair - solo -0.006579 -0.072368 0.059211
+strict medium pair - adversarial 0.006579 -0.046053 0.052632
+strict medium adversarial - solo -0.013158 -0.072368 0.052632
+strict effort solo 0.092105 0.019737 0.164474
+strict effort pair 0.092105 0.026316 0.164474
+strict effort adversarial 0.065789 0.0 0.131579
+strict mean effort 0.083333 0.041667 0.129386
+strict interaction pair vs solo 0.0 -0.098684 0.098684
+strict interaction pair vs adversarial 0.026316 -0.046053 0.098684
+strict interaction adversarial vs solo -0.026316 -0.111842 0.078947
+output ratio low pair / solo 0.865461 0.827897 0.905224
+output ratio low pair / adversarial 0.860009 0.823221 0.900357
+output ratio low adversarial / solo 1.00634 0.969164 1.047951
+output ratio medium pair / solo 0.852091 0.794871 0.913527
+output ratio medium pair / adversarial 0.777708 0.720662 0.842675
+output ratio medium adversarial / solo 1.095644 1.02731 1.164824
+output ratio effort solo 1.646733 1.501829 1.796164
+output ratio effort pair 1.621293 1.444293 1.802164
+output ratio effort adversarial 1.792865 1.625323 1.964103
+post_first ratio low pair / solo 0.855327 0.804005 0.910181
+post_first ratio low pair / adversarial 0.834248 0.787903 0.884052
+post_first ratio low adversarial / solo 1.025266 0.978326 1.07789
+post_first ratio medium pair / solo 0.811278 0.72923 0.903238
+post_first ratio medium pair / adversarial 0.712405 0.643376 0.79392
+post_first ratio medium adversarial / solo 1.138788 1.049268 1.231932
+post_first ratio effort solo 1.593297 1.425164 1.771861
+post_first ratio effort pair 1.511243 1.303431 1.730388
+post_first ratio effort adversarial 1.769713 1.582353 1.96792
+all_timeouts_pass mean effort 0.061404 0.019737 0.105263
+omit3 mean effort 0.080952 0.038095 0.128571
+low solo 104 110 timeouts 1 public only 16 126 means 5656.0 47279.1 120.9 1755.2
+low pair 105 109 timeouts 6 public only 28 137 means 4895.1 47806.9 104.8 1558.6
+agreement kappa r 0.7828947368421053 0.4611087236785562 0.677120084996487
+low adversarial 106 112 timeouts 5 public only 20 132 means 5691.9 48180.7 119.0 1692.5
+agreement kappa r 0.8157894736842105 0.5325131810193321 0.7822101704842894
+medium solo 115 124 timeouts 1 public only 18 142 means 9314.0 47947.9 186.0 3098.8
+medium pair 120 123 timeouts 1 public only 19 142 means 7936.3 48171.9 159.3 2894.1
+agreement kappa r 0.8486842105263158 0.5034090909090909 0.7642380672713978
+medium adversarial 115 122 timeouts 0 public only 16 138 means 10204.8 48802.1 199.8 3127.1
+agreement kappa r 0.8421052631578947 0.48878923766816135 0.774790349649043

@@ -1,0 +1,43 @@
+All
+Counter({'agreement': 2588, 'checker rejection': 99, 'extraction, alternative passes': 30, 'no fresh test': 10, 'incomplete replay': 6, 'extraction, alternative fails': 3})
+checker rejection 99 39 2 Counter({'3': 35, '5': 34, '1': 30})
+extraction, alternative passes 30 28 12 Counter({'3': 14, '1': 11, '5': 5})
+extraction, alternative fails 3 3 2 Counter({'3': 2, '1': 1})
+reference mismatch 0 0 0 Counter()
+incomplete replay 6 6 5 Counter({'1': 5, '3': 1})
+Pre-final
+Counter({'agreement': 1720, 'checker rejection': 65, 'extraction, alternative passes': 25, 'incomplete replay': 6, 'no fresh test': 5, 'extraction, alternative fails': 3})
+checker rejection 65 36 2 Counter({'3': 35, '1': 30})
+extraction, alternative passes 25 24 11 Counter({'3': 14, '1': 11})
+extraction, alternative fails 3 3 2 Counter({'3': 2, '1': 1})
+reference mismatch 0 0 0 Counter()
+incomplete replay 6 6 5 Counter({'1': 5, '3': 1})
+cases 7106 11
+exceptions Counter({'ok': 2625, 'syntax': 34, 'IndexError,IndexError': 16, 'IndexError,IndexError,IndexError': 15, 'no test': 10, 'timeout': 6, 'process -24 ': 5, 'IndexError': 4, 'TypeError,TypeError': 3, 'NameError,NameError': 3, 'SystemError': 2, 'NotImplementedError,NotImplementedError': 2, 'TypeError': 2, 'TypeError,TypeError,TypeError': 2, 'ValueError,ValueError': 2, 'AssertionError,IndexError,IndexError': 1, 'TypeError,TypeError,TypeError,TypeError': 1, 'AttributeError,AttributeError,AttributeError': 1, 'MemoryError,MemoryError,MemoryError': 1, 'OverflowError,OverflowError': 1})
+('low', 'adversarial', 'abc390_g', '3', '1') 2   ok ok limit
+('low', 'adversarial', 'arc194_b', '2', '1') 1   limit limit ok
+('low', 'pair', 'abc389_g', '0', '1') 0   limit limit limit
+('low', 'solo', 'abc390_g', '0', '1') 2   ok ok limit
+('low', 'solo', 'abc392_g', '1', '1') 0   ok limit ok
+('low', 'solo', 'abc397_g', '0', '3') 0   limit limit limit
+{'slots': 2736, 'logged': 2726, 'incomplete': 6, 'mismatch': 0, 'checker_early': 65, 'checker_final': 34, 'extraction_early': 25, 'extraction_final': 5, 'other_extraction': 3, 'episodes_early': 60}
+checker 36 excluded ['arc191_c', 'arc195_c']
+('low', 'solo') [12.74  8.66 16.68]
+('low', 'adversarial') [13.9   9.77 17.84]
+('medium', 'solo') [16.92 12.65 21.31]
+('medium', 'adversarial') [24.59 20.04 28.98]
+either 25 excluded ['abc388_g', 'abc389_e', 'abc391_g', 'abc393_d', 'abc394_f', 'abc395_f', 'abc396_g', 'abc397_g', 'abc398_d', 'arc191_c', 'arc195_b', 'arc195_c', 'arc196_b']
+('low', 'solo') [11.79  7.11 15.87]
+('low', 'adversarial') [13.37  8.63 17.4 ]
+('medium', 'solo') [15.71 10.71 21.22]
+('medium', 'adversarial') [24.95 20.51 29.52]
+all extraction 24 excluded ['abc388_g', 'abc389_e', 'abc391_g', 'abc393_d', 'abc394_f', 'abc395_f', 'abc396_g', 'abc397_g', 'abc398_d', 'abc398_f', 'arc191_c', 'arc195_b', 'arc195_c', 'arc196_b']
+('low', 'solo') [11.69  6.85 15.82]
+('low', 'adversarial') [13.29  8.49 17.41]
+('medium', 'solo') [15.69 10.65 21.21]
+('medium', 'adversarial') [24.94 20.49 29.66]
+complete only 20 excluded ['abc388_g', 'abc389_e', 'abc389_g', 'abc390_g', 'abc391_g', 'abc392_g', 'abc393_d', 'abc394_f', 'abc395_f', 'abc396_g', 'abc397_g', 'abc398_d', 'abc398_f', 'arc191_c', 'arc194_b', 'arc195_b', 'arc195_c', 'arc196_b']
+('low', 'solo') [12.02  6.48 16.88]
+('low', 'adversarial') [13.45  7.71 18.38]
+('medium', 'solo') [14.08  9.08 19.77]
+('medium', 'adversarial') [22.54 18.21 26.6 ]

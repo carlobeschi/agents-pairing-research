@@ -1,0 +1,34 @@
+effort,protocol,task,repeat,turn,rule,blocks,sha256,logged,total,reference,audited,outcomes,status
+low,adversarial,abc388_g,2,3,integer tokens,1,011f34482fe2d98a13949074389f8fac0d725544c211bc1cccc44d7158e08935,0,2,0,0,00,ok
+low,adversarial,abc388_g,3,5,integer tokens,1,3a4ef98d72416ee5c0c78c94bd5e8721dc5478a336d0f8e68ca2a351a097561e,0,2,2,2,11,ok
+low,adversarial,abc391_g,1,3,integer tokens,1,2041c12a342a5e750d5a0e7a4374e0f89ecb6627589e20381370cc7dd6c07d69,0,3,3,3,111,ok
+low,adversarial,abc393_d,0,1,integer tokens,1,2d3aaf4e75c6b3b715d76161d7b3b5f83158589895b64fa54ebfebc29694631e,0,3,3,3,111,ok
+low,adversarial,abc393_d,2,1,integer tokens,1,2d3aaf4e75c6b3b715d76161d7b3b5f83158589895b64fa54ebfebc29694631e,0,3,3,3,111,ok
+low,adversarial,abc396_g,2,3,integer tokens,1,d006ed0c5d56edca2cca8c3f5e104f06c17cfa5440999e8f735c5da155fda6b6,0,3,3,3,111,ok
+low,adversarial,abc398_d,0,3,bit string,1,6a9bb71d457977b1cda96a8230ef1950ecb181a1b85a2240e75bd2d4ddd63f1c,0,3,3,3,111,ok
+low,adversarial,abc398_f,0,5,palindrome,1,03fc791761157cb48777e51c86a4596d60991a3ee9591ee743a136fa11339d82,0,3,3,3,111,ok
+low,pair,abc388_g,3,3,integer tokens,1,dc7b9a18ed66daea4bb5ab1beef52be21dbde4356a49a2dca41e3e2c3d73d7f7,0,2,2,2,11,ok
+low,pair,abc395_f,0,3,integer tokens,1,4ceb35f9d15b3460104373eb4fa7bab584c580eda9bd17ac5eb2e0d66bd8887b,0,4,4,4,1111,ok
+low,pair,abc396_g,2,1,integer tokens,1,3db5354ba86d249ab2c6382f63bd185c6ac2e990f06bf07e601a377cabee1b80,0,3,3,3,111,ok
+low,pair,arc195_b,3,1,yes/no,1,83b1414116190522f47fedae1e2b15c011173deef22ccd54a8e7014c53e3949c,0,3,3,3,111,ok
+low,solo,abc388_g,0,3,integer tokens,1,fa694b8523dd545547939879c383b74afc19ccc5e0860369cd79ecf93cc2e963,0,2,0,0,00,ok
+low,solo,abc394_f,1,3,integer tokens,1,38df43c7d578f03329b8276d75d811c9f32bf29b00f3f5a68e7c4fce45466745,0,3,3,3,111,ok
+low,solo,abc397_g,3,3,integer tokens,1,a35a48ae4455624ebc9a672d23f5f735218255889d0090cb52a084f347f778ae,0,3,3,3,111,ok
+medium,adversarial,abc388_g,1,3,integer tokens,1,1c188540789cca654d5e7a737b863aefadddcec091a3aee896a20411a9720a56,0,2,2,2,11,ok
+medium,adversarial,abc388_g,3,5,integer tokens,1,ee5bba95aa16b0f023bc33a998ee3139116c6d2d8f88b146d621ec47f62a17c2,0,2,2,2,11,ok
+medium,adversarial,abc389_e,0,1,integer tokens,1,ee532282a0ba87c3bf7daea753161404095361bf416d05bec480cff12f6ff50c,0,2,2,2,11,ok
+medium,adversarial,abc394_f,3,1,integer tokens,1,4b1d640a9d999b84a98149440280d27b29bbd499fefe57005930c0a8b71cb263,0,3,3,3,111,ok
+medium,adversarial,arc195_b,1,3,yes/no,1,9c5c2ee5b91ab94ba4f22208e34a56600a1f6b702f94de97d2bd43e29945516f,0,3,3,3,111,ok
+medium,adversarial,arc195_b,3,3,yes/no,1,a776739f0355acdbe7d939e9dd0e4864437f69a58389b50c59bf2cf21b9e2fda,0,3,3,3,111,ok
+medium,adversarial,arc196_b,1,3,integer tokens,1,97226446265c6f232320a51b4d618ecf38fed62fc9fcc31db3185e018c05b751,0,1,1,1,1,ok
+medium,pair,abc388_g,0,1,integer tokens,1,f1c731b2e390b59335591a1a4a6a753718a3b7ca82dfab1b5da291485dd2ddf5,0,2,2,2,11,ok
+medium,pair,abc394_f,2,1,integer tokens,1,6ea05d3cd15200744c7b3073d4ef21b41d61c52821e66dc8c7c32bc776f0dec0,0,3,1,1,010,ok
+medium,solo,abc388_g,0,3,integer tokens,1,2d69e0e393c5663bb44e151445a003d31cc05abef3bbed0481f6e600725471f8,0,2,2,2,11,ok
+medium,solo,abc388_g,0,5,integer tokens,1,c8cc594fd929eff0f5fc9ae28aca8d403966f32c7fcfc0684ef2ebf74fa0921d,0,2,2,2,11,ok
+medium,solo,abc388_g,1,1,integer tokens,1,fc6099149d554fc7f45de7b2e3f02b6be1d3eceb5445b3bf0a9e70458ebd5133,0,2,2,2,11,ok
+medium,solo,abc388_g,1,3,integer tokens,1,662ea63f754e01cebee9959afa82195eecc384d5b757c2af14762db06979a396,0,2,2,2,11,ok
+medium,solo,abc388_g,2,1,integer tokens,1,db56db4f7f1689956e818a3b698ced45039ecfe4f222a03358c5630a583d1228,0,2,2,2,11,ok
+medium,solo,abc388_g,3,5,integer tokens,1,e3d7df004f3e329ae3beeab69488700a7b06cae10c81b04ad751efef55710f4d,0,2,2,2,11,ok
+medium,solo,abc393_d,1,1,integer tokens,1,43b7886d837f01cf3715082806d64df8ee14738beba0c9181212ce6b4da1ca50,0,3,3,3,111,ok
+medium,solo,arc195_b,0,3,yes/no,1,a459a952eda4f89945773c28c75b9969bef931c4ab98d618fc29fb9221f2683d,0,3,3,3,111,ok
+medium,solo,arc195_b,2,1,yes/no,1,084127fcbaec04133208c0961067a92691b7efd7841f559d6f4c3f0712412ca1,0,3,3,3,111,ok

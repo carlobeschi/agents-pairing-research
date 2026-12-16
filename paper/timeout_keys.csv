@@ -1,0 +1,15 @@
+task_id,repeat,protocol,effort,original_hidden_passed_before_first_failure,hidden_total,rerun_alone_correct_cases,rerun_alone_slowest_case_s,passes_alone_within_10s
+abc392_g,0,solo,low,5,25,25,9.2,True
+abc392_g,0,pair,low,5,25,25,9.0,True
+abc389_g,1,pair,low,21,25,25,8.9,True
+abc392_g,2,pair,low,5,25,25,9.1,True
+abc389_g,2,pair,low,21,25,25,14.2,False
+abc389_g,3,pair,low,4,25,25,39.1,False
+abc392_g,3,pair,low,15,25,25,9.1,True
+abc392_g,0,adversarial,low,5,25,25,9.3,True
+abc389_g,1,adversarial,low,21,25,25,8.4,True
+abc392_g,1,adversarial,low,5,25,25,9.0,True
+abc392_g,2,adversarial,low,5,25,25,9.1,True
+arc193_b,3,adversarial,low,2,25,14,60.3,False
+abc392_g,2,solo,medium,5,25,25,9.1,True
+arc196_d,2,pair,medium,18,25,25,9.9,True

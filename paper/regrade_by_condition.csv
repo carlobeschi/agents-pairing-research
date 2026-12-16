@@ -1,0 +1,7 @@
+protocol,effort,attempts,original_solved,corrected_solved,gained,lost
+solo,low,152,104,110,6,0
+pair,low,152,105,109,4,0
+adversarial,low,152,106,112,6,0
+solo,medium,152,115,124,9,0
+pair,medium,152,120,123,4,1
+adversarial,medium,152,115,122,7,0

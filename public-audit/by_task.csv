@@ -1,0 +1,39 @@
+task,rule,slots,logged,incomplete,mismatch,checker_early,checker_final,extraction_early,extraction_final,other_extraction,episodes_early
+abc387_f,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc388_g,integer tokens,72,72,0,0,0,0,7,4,2,6
+abc389_e,integer tokens,72,72,0,0,0,0,1,0,0,1
+abc389_f,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc389_g,integer tokens,72,72,1,0,0,0,0,0,0,0
+abc390_g,integer tokens,72,72,2,0,0,0,0,0,0,0
+abc391_e,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc391_g,integer tokens,72,72,0,0,0,0,1,0,0,1
+abc392_g,integer tokens,72,72,1,0,0,0,0,0,0,0
+abc393_d,integer tokens,72,72,0,0,0,0,3,0,0,3
+abc393_f,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc394_f,integer tokens,72,72,0,0,0,0,2,0,1,2
+abc394_g,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc395_e,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc395_f,integer tokens,72,72,0,0,0,0,1,0,0,1
+abc396_e,xor,72,72,0,0,0,0,0,0,0,0
+abc396_g,integer tokens,72,72,0,0,0,0,2,0,0,2
+abc397_f,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc397_g,integer tokens,72,71,1,0,0,0,1,0,0,1
+abc398_d,bit string,72,72,0,0,0,0,1,0,0,1
+abc398_f,palindrome,72,72,0,0,0,0,0,1,0,0
+abc398_g,winner,72,72,0,0,0,0,0,0,0,0
+abc399_e,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc399_f,integer tokens,72,72,0,0,0,0,0,0,0,0
+abc400_g,integer tokens,72,72,0,0,0,0,0,0,0,0
+arc190_d,integer tokens,72,72,0,0,0,0,0,0,0,0
+arc191_c,order,72,72,0,0,47,20,0,0,0,24
+arc192_b,case insensitive,72,71,0,0,0,0,0,0,0,0
+arc193_a,integer tokens,72,69,0,0,0,0,0,0,0,0
+arc193_b,integer tokens,72,69,0,0,0,0,0,0,0,0
+arc194_b,integer tokens,72,72,1,0,0,0,0,0,0,0
+arc194_c,integer tokens,72,72,0,0,0,0,0,0,0,0
+arc194_e,yes/no,72,71,0,0,0,0,0,0,0,0
+arc195_b,yes/no,72,72,0,0,0,0,5,0,0,5
+arc195_c,cycle,72,72,0,0,18,14,0,0,0,12
+arc196_a,integer tokens,72,72,0,0,0,0,0,0,0,0
+arc196_b,integer tokens,72,72,0,0,0,0,1,0,0,1
+arc196_d,yes/no,72,71,0,0,0,0,0,0,0,0
