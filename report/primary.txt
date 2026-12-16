@@ -1,0 +1,20 @@
+Primary
+frozen   116/142 vs 114/142   P-A +1.41 pp [-4.93, +7.04]
+audited  117/142 vs 117/142   P-A +0.00 pp [-5.63, +5.63]
+Mean output tokens A/P 1.158
+Hard (includes primary hard repeats)
+frozen   105/152 vs 106/152   P-A -0.66 pp [-7.89, +5.92]
+audited  109/152 vs 112/152   P-A -1.97 pp [-8.55, +4.61]
+Mean output tokens A/P 1.163
+Changed hidden grades (zero-based repeats)
+abc396_e adversarial 0 0 -> 1
+abc396_e adversarial 1 0 -> 1
+abc396_e adversarial 2 0 -> 1
+abc396_e adversarial 3 0 -> 1
+abc396_e pair 0 0 -> 1
+abc396_e pair 1 0 -> 1
+abc396_e pair 2 0 -> 1
+abc396_e pair 3 0 -> 1
+arc191_a pair 1 1 -> 0
+arc191_c adversarial 0 0 -> 1
+arc195_c adversarial 2 0 -> 1

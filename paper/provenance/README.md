@@ -1,3 +1,5 @@
+> **Update.** The [v1.0 report](../../report/PairBench-v1.0.pdf) includes the subsequent five-program replay. The source verification below is unchanged.
+
 # Prompt and extraction verification · 16 December 2026
 
 This supplement updates Appendix A.3 and Section 4.3 of [Draft 2](../PairBench-Draft-2.md). The dated paper is preserved as written. The original experiment and recorded grades are unchanged.

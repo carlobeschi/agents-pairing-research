@@ -1,3 +1,5 @@
+> **16 December follow-up.** The [original extractor](../paper/provenance/README.md) was verified. All five [recovered final programs](../report/programs) passed 25/25 sampled hidden cases each. See [Section 4.5](../report/PairBench-v1.0.md). The dated audit below preserves what was known before that check.
+
 # What did the coding agents actually get tested on?
 
 PairBench · 15 December 2026 · Public feedback audit across 38 hard tasks

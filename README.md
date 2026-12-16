@@ -6,35 +6,41 @@ Does a coding model solve more problems when two roles share ownership and rotat
 
 The author–reviewer protocol generated **15.8% more output tokens** on average. The experiment matched calls and revision opportunities. Billing and end-to-end latency were not measured.
 
-## Paper and research materials
+## Read the report
 
-[Five Calls to Solve a Programming Problem · PDF](paper/PairBench-Draft-2.pdf) · [Markdown](paper/PairBench-Draft-2.md) · Draft 2, 15 December 2026
+**[Five Calls to Solve a Programming Problem · PDF](report/PairBench-v1.0.pdf)** · [Markdown](report/PairBench-v1.0.md) · Technical Report v1.0 · 16 December 2026
 
-The [16 December supplement](paper/provenance/README.md) verifies the prompt templates and program extractor against the retained harness. Read it alongside the paper. The [expanded public-test audit](public-audit/PairBench-public-audit.md) examines all 38 hard tasks and distinguishes checker errors from code extraction failures.
+Carlo Beschi · Independent research · [Human and AI contributions](AI_ASSISTANCE.md) · No external academic peer review
 
-The exploratory study compared solo, pair and adversarial workflows at two effort settings. Its 912 attempts include 304 from the hard extension. Pair generated 13.5–22.2% fewer output tokens than the other workflows. With equal weight for input and output the differences were 0.4–4.9%. Monetary savings and equivalent solve rates remain unestablished.
+The exploratory study compared three workflows at two effort settings. The 912 hard-task attempts include 304 from the hard extension. Pair produced 13.5–22.2% fewer output tokens. Counting input and output equally reduced that gap to 0.4–4.9%. The study does not establish equivalent success or financial savings.
 
-- [Reproduce the six-condition analysis](paper/README.md) from derived measurements.
-- [Inspect the 38-task audit](public-audit/README.md) and regenerate its summary.
-- [Read the prompt examples](paper/provenance/prompts.json) for all three schedules.
+The audit changed 37 grades and identified five more responses where the harness selected prose instead of code. [All five programs](report/programs) passed the sampled hidden suites. Only one belongs to the original primary sample. Including it after checker corrections gives 117 versus 118 solves. The original verdict remains inconclusive.
 
-## Reproduce the comparison offline
+## Reproduce the results
 
-From the repository root, using Python 3.10+ and the standard library, run
+Use Python 3.14 in a clean environment. The analysis is offline after package installation.
 
 ```sh
-python3 -m analysis.reproduce
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements.txt
+python3 reproduce.py
 ```
 
-This reads the [436 distinct Luna episodes](analysis/episodes.csv) and the [task split manifest](analysis/split.csv). It prints the original and audited estimates, token ratios and every changed grade. It makes no model calls and executes no generated submissions.
+The last command works in a temporary copy. It checks input hashes, regenerates the primary comparison, the six-condition analysis and the public feedback summaries, and verifies the five source hashes and extraction sensitivity against 125 saved verdicts. It neither invokes models nor executes generated programs. It checks numerical results, not byte-identical charts or every sentence in the report.
 
-## Data availability
+For the original primary comparison alone, run `python3 -m analysis.reproduce` with standard-library Python 3.10+. [Instructions for actual program replay](DATA_ACCESS.md) describe the separate benchmark requirement.
 
-This standalone research snapshot contains code, derived measurements, problem identifiers and split assignments. Original problem statements, test inputs and answers, raw conversations and generated submissions are excluded. The MIT license does not grant rights to third-party benchmark material. The original experiment commit IDs refer to the private source history.
+## Inspect the evidence
 
-The primary analysis requires no benchmark download. For separate generation work see [LiveCodeBench test6](https://huggingface.co/datasets/livecodebench/code_generation_lite) and the [preparation code](pairbench/prepare_data.py). Only process trusted data in an isolated environment. The legacy loader uses Python pickle. The original decompressed tasks JSONL had SHA-256 `6b677e88389c31814802c408f66f9e0a49546ffa1a0e7abeed1615a58a89804a`. Rebuilding from a mutable upstream source may yield different bytes.
+- [Primary and hard follow-up](analysis/README.md) · [436 episode rows](analysis/episodes.csv)
+- [Six-condition analysis](paper/README.md) · [912 episode rows](paper/episodes.csv)
+- [All 38 tasks](public-audit/PairBench-public-audit.md) · [2,736 scheduled code turns](public-audit/audit_results.csv)
+- [Recovered code](report/programs) · [125 hidden verdicts](report/recovered.csv) · [Sensitivity estimates](report/sensitivity.txt)
+- [15 prompt examples](paper/provenance/prompts.json) · [Provenance](paper/provenance/README.md)
+- [Data access and scope of licences](DATA_ACCESS.md) · [Version history](CHANGELOG.md)
 
-The archived harness preserves the original checker and extraction limitations for inspection. See the [public-test audit](public-audit/PairBench-public-audit.md) before reusing it.
+The original report text and figures in report/ are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original research software is [MIT](LICENSE). Third-party material and model-generated submissions are outside these licence grants.
 
 ## What changed between arms?
 

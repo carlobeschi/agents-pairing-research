@@ -1,2 +1,7 @@
 paper/*.csv -text
 public-audit/*.csv -text
+
+report/*.csv -text
+report/programs/*.py -text
+analysis/*.csv -text
+report/*.txt text eol=lf
