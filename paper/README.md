@@ -1,4 +1,6 @@
-# PairBench | Draft 2 analysis release candidate
+# PairBench | Draft 2 analysis archive
+
+This directory preserves the Draft 2 analysis and its original reproduction instructions. For the published version, see [Technical Report v1.0](../report/PairBench-v1.0.md). To reproduce the release results, follow the [repository instructions](../README.md#reproduce-the-results) from the repository root.
 
 Run `python reproduce.py` after extracting the archive. Tested with Python 3.12.16, NumPy 2.3.5 and Matplotlib 3.10.8. The analysis needs no network, hosted model, credentials or execution of generated programs. It overwrites local reports and figures. Check input integrity separately with `sha256sum -c inputs.sha256`.
 
