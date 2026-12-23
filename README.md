@@ -6,7 +6,7 @@ I kept coming across the same piece of advice about writing software with AI. Ge
 
 By then it seemed to be everywhere. Every now and then I'd come across someone who'd tried getting two agents to pair program. I was curious about that one. I'd spent years working with software teams and I wanted to see some evidence. Would the agents solve more problems if they took turns at the keyboard?
 
-I used [OpenResearch](AI_ASSISTANCE.md) to explore that question. I was also trying to learn how to do research with agents. I've been calling this *vibe research*. I brought the question. For much of the methodology, the agents took the lead and I followed along. I'm still working through some of those choices.
+I used [OpenResearch](AI_ASSISTANCE.md) to explore that question. I was also trying to learn how to do research with agents. I've been calling this *vibe research*. I directed the study. The agents took the lead on much of the methodology and analysis. I'm still working through some of those choices.
 
 **The short answer is that the experiment was inconclusive.**
 
