@@ -2,13 +2,11 @@
 
 ## A note from Carlo · 23 December 2026
 
-Section 9 of the published report says I “directed the study”. I'd like to be more precise about what that meant in practice.
+I directed the study. I chose the research question, approved the staged analyses, reviewed the findings and decided which follow-up checks to pursue. I ran the six-condition regrade using a script written by Claude and read the manuscript drafts. I take responsibility for how I interpret and report the findings.
 
-I chose the question and used OpenResearch partly to learn how to do research with agents. The agents took the lead on much of the methodology and analysis. I often followed their lead and I'm still developing my understanding of some of those decisions.
+Part of my reason for using OpenResearch was to learn how to do research with agents. They took the lead on much of the methodology and analysis. I often followed their lead and I'm still working through the reasoning behind some of those decisions.
 
-I approved the staged analyses, reviewed the findings and chose which follow-up checks to pursue. I ran the six-condition regrade using a script written by Claude and read the manuscript drafts. I take responsibility for how I interpret and report the findings.
-
-This note clarifies the division of work. The [published report](report/PairBench-v1.0.md) remains as released.
+For the original account of contributions, see [section 9 of the report](report/PairBench-v1.0.md#9---author-contributions-and-ai-assistance).
 
 ## How the research was carried out
 
